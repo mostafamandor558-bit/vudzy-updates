@@ -1,13 +1,13 @@
 {
- "vc": 43,
- "name": "Vudzy Boost 1.9.7",
- "tag": "boost-vc43",
- "apk": "VudzyBoost-1.9.7.apk",
- "size": 1559956,
- "sha256": "7f9d31d9adb62161029886de687752c7d9132fa83698c633d4737ded2f6f4281",
- "patch": "VudzyBoost-1.9.7-from-vc42.vdp",
- "patchFrom": 42,
- "patchSize": 983543,
- "patchSha256": "e6db08fbfbdba033e6ef6203cc60ae6e5d16caff1cab925f3eb50804d26f9cad",
- "notes": "العداد بقى بيقيس مسار اللعبة الحقيقي (جوّه النفق من ترافيكها، أو نت الموبايل لما تكون برّه)، وبيقفل مع الدرع، والجلسة مابتبدأش قبل الدرع."
+ "vc": 44,
+ "name": "Vudzy Boost 1.9.8",
+ "tag": "boost-vc44",
+ "apk": "VudzyBoost-1.9.8.apk",
+ "size": 1560532,
+ "sha256": "7dba99463d302448fc3a142b9103c91846c07c2875f59142fb8f3830b9b36d7e",
+ "patch": "VudzyBoost-1.9.8-from-vc43.vdp",
+ "patchFrom": 43,
+ "patchSize": 980118,
+ "patchSha256": "93592dca64c9e51188254d9ccf6b05860bcbd96b56b70797b3ff7a099d95a941",
+ "notes": "الجلسة مابقتش تتقفل وانت بتلعب (سجل التطبيقات بقى بيفتكر آخر تطبيق)، وإشعار الدرع بقى بيقول الحقيقة لو وقع، وتحذير الزحمة بقى على وسط القياسات."
 }
