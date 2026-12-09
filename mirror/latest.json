@@ -1,22 +1,13 @@
 {
- "vc": 39,
- "name": "Vudzy Boost 1.9.3",
- "tag": "boost-vc39",
- "apk": "VudzyBoost-1.9.3.apk",
- "size": 1557600,
- "sha256": "33faa9672d25b1c63b29b6a5d469020813b424f6bcb1f35b63b5ea0a2fd55a97",
- "patch": "VudzyBoost-1.9.3-from-vc37.vdp",
- "patchFrom": 37,
- "patchSize": 986343,
- "patchSha256": "764c5cfcd5726cc2964654efaab483c649d0b4c45cc578397ef38183c17f8d99",
- "notes": "إصلاح عنوان المصدر في القياس + مسح MTU تلقائي + اختبار أصغر باكيت.",
- "boost": {
-  "versionCode": 42,
-  "versionName": "1.9.6",
-  "apk": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/boost-vc42/VudzyBoost-1.9.6.apk",
-  "patches": {
-   "40": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/boost-vc42/VudzyBoost-1.9.6-from-vc40.vdp",
-   "39": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/boost-vc42/VudzyBoost-1.9.6-from-vc39.vdp"
-  }
- }
+ "vc": 42,
+ "name": "Vudzy Boost 1.9.6",
+ "tag": "boost-vc42",
+ "apk": "VudzyBoost-1.9.6.apk",
+ "size": 1559256,
+ "sha256": "60b27d57349e549aea82c523879f000acefa500d80e9a377de20869c24b66a1d",
+ "patch": "VudzyBoost-1.9.6-from-vc40.vdp",
+ "patchFrom": 40,
+ "patchSize": 984808,
+ "patchSha256": "fec03e0b1009aaf59ce8a4a5f79e63bf7e57f44ebae18d1782c999c031ff09a8",
+ "notes": "النفق بقى مايقدرش يقطع النت عن اللعبة: اللعبة تدخل النفق بعد رد حقيقي بس، وإلا تفضل على نتك والباقي هو اللي مقطوع."
 }
