@@ -1,13 +1,13 @@
 {
- "vc": 42,
- "name": "Vudzy Boost 1.9.6",
- "tag": "boost-vc42",
- "apk": "VudzyBoost-1.9.6.apk",
- "size": 1559256,
- "sha256": "60b27d57349e549aea82c523879f000acefa500d80e9a377de20869c24b66a1d",
- "patch": "VudzyBoost-1.9.6-from-vc39.vdp",
- "patchFrom": 39,
- "patchSize": 985673,
- "patchSha256": "f387b6a1a2583f623e61499d4f3ace4f58d538cfca1ad67cd420faa465dcc4e4",
- "notes": "النفق بقى مايقدرش يقطع النت عن اللعبة: اللعبة تدخل النفق بعد رد حقيقي بس، وإلا تفضل على نتك والباقي هو اللي مقطوع."
+ "vc": 43,
+ "name": "Vudzy Boost 1.9.7",
+ "tag": "boost-vc43",
+ "apk": "VudzyBoost-1.9.7.apk",
+ "size": 1559956,
+ "sha256": "7f9d31d9adb62161029886de687752c7d9132fa83698c633d4737ded2f6f4281",
+ "patch": "VudzyBoost-1.9.7-from-vc42.vdp",
+ "patchFrom": 42,
+ "patchSize": 983543,
+ "patchSha256": "e6db08fbfbdba033e6ef6203cc60ae6e5d16caff1cab925f3eb50804d26f9cad",
+ "notes": "العداد بقى بيقيس مسار اللعبة الحقيقي (جوّه النفق من ترافيكها، أو نت الموبايل لما تكون برّه)، وبيقفل مع الدرع، والجلسة مابتبدأش قبل الدرع."
 }
