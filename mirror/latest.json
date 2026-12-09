@@ -1,13 +1,13 @@
 {
- "vc": 33,
- "name": "Vudzy Boost 1.8.9",
- "tag": "boost-vc33",
- "apk": "VudzyBoost-1.8.9.apk",
- "size": 1553596,
- "sha256": "350c88cdfeb07edaf6324ca4450c3056b01f04c44eab05dcb8abb3db5b8484d7",
- "patch": "VudzyBoost-1.8.9-from-vc32.vdp",
- "patchFrom": 32,
- "patchSize": 965277,
- "patchSha256": "8f9b72a43dc5522c31ce5da389f32917ccacfdbfbc340d891d44e188cf98be30",
- "notes": "إغلاق تلقائي للجلسة 5 دقايق بعد الخروج + استكمال لو رجع خلال دقيقتين."
+ "vc": 34,
+ "name": "Vudzy Boost 1.8.10",
+ "tag": "boost-vc34",
+ "apk": "VudzyBoost-1.8.10.apk",
+ "size": 1553916,
+ "sha256": "18f6692e466f3e1445462f06b6cecbc0c9042decb79a2d98c346a510cf188ea2",
+ "patch": "VudzyBoost-1.8.10-from-vc33.vdp",
+ "patchFrom": 33,
+ "patchSize": 963918,
+ "patchSha256": "3300155bc269ca8e761bd7ed60f455b1fa219692322851d0f694944bc2177d76",
+ "notes": "قياس قبل/بعد من جوه النفق + إغلاق تلقائي للجلسة."
 }
