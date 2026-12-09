@@ -1,13 +1,13 @@
 {
- "vc": 37,
- "name": "Vudzy Boost 1.9.1",
- "tag": "boost-vc37",
- "apk": "VudzyBoost-1.9.1.apk",
- "size": 1555236,
- "sha256": "09c6c2433ce05e7a4660cd8882a7c4a73051ef6ff634a90fa839a558a6ec1534",
- "patch": "VudzyBoost-1.9.1-from-vc36.vdp",
- "patchFrom": 36,
- "patchSize": 979279,
- "patchSha256": "4711e33e876c197aae965f14ed2de6ab64b112ab6d2bb2c484b60a68f100b428",
- "notes": "التطبيق بره النفق + قياس حقيقي من جوه النفق عبر السوكيت المحمي."
+ "vc": 39,
+ "name": "Vudzy Boost 1.9.3",
+ "tag": "boost-vc39",
+ "apk": "VudzyBoost-1.9.3.apk",
+ "size": 1557600,
+ "sha256": "33faa9672d25b1c63b29b6a5d469020813b424f6bcb1f35b63b5ea0a2fd55a97",
+ "patch": "VudzyBoost-1.9.3-from-vc37.vdp",
+ "patchFrom": 37,
+ "patchSize": 986343,
+ "patchSha256": "764c5cfcd5726cc2964654efaab483c649d0b4c45cc578397ef38183c17f8d99",
+ "notes": "إصلاح عنوان المصدر في القياس + مسح MTU تلقائي + اختبار أصغر باكيت."
 }
