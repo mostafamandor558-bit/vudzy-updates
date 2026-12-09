@@ -1,13 +1,13 @@
 {
- "vc": 31,
- "name": "Vudzy Boost 1.8.7",
- "tag": "boost-vc31",
- "apk": "VudzyBoost-1.8.7.apk",
- "size": 1551608,
- "sha256": "492c15dd25562bbae6561837a77644b233ebecd0cda85abfd8a8845365a3fd1c",
- "patch": "VudzyBoost-1.8.7-from-vc30.vdp",
- "patchFrom": 30,
- "patchSize": 979896,
- "patchSha256": "633a5e0a8341ea961efa1ec5806a1fca330cccb55580062a6671a45440c65e86",
- "notes": "نفق واحد (WARP للعبة) + عداد بينج عائم + كشف NAT بـSTUN."
+ "vc": 32,
+ "name": "Vudzy Boost 1.8.8",
+ "tag": "boost-vc32",
+ "apk": "VudzyBoost-1.8.8.apk",
+ "size": 1553128,
+ "sha256": "6ad617bc2c1e208c0c6113df310f92789a2bc3e1ea0c2d3eedc32b96315a40de",
+ "patch": "VudzyBoost-1.8.8-from-vc31.vdp",
+ "patchFrom": 31,
+ "patchSize": 978020,
+ "patchSha256": "43444851a948fdd48cfe8f84d74a723cdb46a6059def90e52593ed66434b4e19",
+ "notes": "WARP على 4 بورتات و10 عناوين + شيلد محلي لو UDP مقفول + علامة تحديث صغيرة في الهيدر."
 }
