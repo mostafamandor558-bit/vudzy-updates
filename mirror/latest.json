@@ -1,0 +1,13 @@
+{
+ "vc": 28,
+ "name": "Vudzy Boost 1.8.4",
+ "tag": "boost-vc28",
+ "apk": "VudzyBoost-1.8.4.apk",
+ "size": 1544020,
+ "sha256": "2e80467cab47911d0198b1c0e3368a9aea54170f06904b077ec44c889be77feb",
+ "patch": "VudzyBoost-1.8.4-from-vc27.vdp",
+ "patchFrom": 27,
+ "patchSize": 972297,
+ "patchSha256": "313629e4649afab59f85492519d5a6d1ba5da19a783891d604e1bd62aede637c",
+ "notes": "الدرع بقى يشتغل (مسار VPN واحد صحيح) + أيقونة تحديث في أعلى الشاشة."
+}
