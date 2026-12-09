@@ -1,13 +1,13 @@
 {
- "vc": 34,
- "name": "Vudzy Boost 1.8.10",
- "tag": "boost-vc34",
- "apk": "VudzyBoost-1.8.10.apk",
- "size": 1553916,
- "sha256": "18f6692e466f3e1445462f06b6cecbc0c9042decb79a2d98c346a510cf188ea2",
- "patch": "VudzyBoost-1.8.10-from-vc33.vdp",
- "patchFrom": 33,
- "patchSize": 963918,
- "patchSha256": "3300155bc269ca8e761bd7ed60f455b1fa219692322851d0f694944bc2177d76",
- "notes": "قياس قبل/بعد من جوه النفق + إغلاق تلقائي للجلسة."
+ "vc": 35,
+ "name": "Vudzy Boost 1.8.11",
+ "tag": "boost-vc35",
+ "apk": "VudzyBoost-1.8.11.apk",
+ "size": 1554352,
+ "sha256": "a8ebc75472d42b0eed87e55ef06ec34dc933c8cd5b9e6906082e94198bc61b08",
+ "patch": "VudzyBoost-1.8.11-from-vc34.vdp",
+ "patchFrom": 34,
+ "patchSize": 973745,
+ "patchSha256": "31b625f9107aeb8c86cc87e42a8f4e6cc2fb3b4dfdc010ca7a930281cf407828",
+ "notes": "تذكّر آخر سيرفر رد + مفيش قفل بالساعة + قياس تأكيد من جوه النفق."
 }
