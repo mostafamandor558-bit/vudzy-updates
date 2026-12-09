@@ -1,13 +1,13 @@
 {
- "vc": 35,
- "name": "Vudzy Boost 1.8.11",
- "tag": "boost-vc35",
- "apk": "VudzyBoost-1.8.11.apk",
- "size": 1554352,
- "sha256": "a8ebc75472d42b0eed87e55ef06ec34dc933c8cd5b9e6906082e94198bc61b08",
- "patch": "VudzyBoost-1.8.11-from-vc34.vdp",
- "patchFrom": 34,
- "patchSize": 973745,
- "patchSha256": "31b625f9107aeb8c86cc87e42a8f4e6cc2fb3b4dfdc010ca7a930281cf407828",
- "notes": "تذكّر آخر سيرفر رد + مفيش قفل بالساعة + قياس تأكيد من جوه النفق."
+ "vc": 36,
+ "name": "Vudzy Boost 1.9.0",
+ "tag": "boost-vc36",
+ "apk": "VudzyBoost-1.9.0.apk",
+ "size": 1554468,
+ "sha256": "4cd92605e07461930a33bb4a7f602934eba55d5dbbdb06a1511a896acb8ae1b6",
+ "patch": "VudzyBoost-1.9.0-from-vc35.vdp",
+ "patchFrom": 35,
+ "patchSize": 974853,
+ "patchSha256": "f2ea1617636bf8932e14adcd1f8aa3c908cee841b748a49d99971a5adf3fa7bf",
+ "notes": "مراجعة شاملة: دورة حياة النفق، إشعار عند القفل، عدّاد البينج، wakelock، حفظ الجلسة، تهنيج الواجهة."
 }
