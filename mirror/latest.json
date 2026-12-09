@@ -1,13 +1,13 @@
 {
- "vc": 32,
- "name": "Vudzy Boost 1.8.8",
- "tag": "boost-vc32",
- "apk": "VudzyBoost-1.8.8.apk",
- "size": 1553128,
- "sha256": "6ad617bc2c1e208c0c6113df310f92789a2bc3e1ea0c2d3eedc32b96315a40de",
- "patch": "VudzyBoost-1.8.8-from-vc31.vdp",
- "patchFrom": 31,
- "patchSize": 978020,
- "patchSha256": "43444851a948fdd48cfe8f84d74a723cdb46a6059def90e52593ed66434b4e19",
- "notes": "WARP على 4 بورتات و10 عناوين + شيلد محلي لو UDP مقفول + علامة تحديث صغيرة في الهيدر."
+ "vc": 33,
+ "name": "Vudzy Boost 1.8.9",
+ "tag": "boost-vc33",
+ "apk": "VudzyBoost-1.8.9.apk",
+ "size": 1553596,
+ "sha256": "350c88cdfeb07edaf6324ca4450c3056b01f04c44eab05dcb8abb3db5b8484d7",
+ "patch": "VudzyBoost-1.8.9-from-vc32.vdp",
+ "patchFrom": 32,
+ "patchSize": 965277,
+ "patchSha256": "8f9b72a43dc5522c31ce5da389f32917ccacfdbfbc340d891d44e188cf98be30",
+ "notes": "إغلاق تلقائي للجلسة 5 دقايق بعد الخروج + استكمال لو رجع خلال دقيقتين."
 }
