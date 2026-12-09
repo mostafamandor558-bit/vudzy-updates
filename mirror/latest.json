@@ -1,13 +1,13 @@
 {
- "vc": 30,
- "name": "Vudzy Boost 1.8.6",
- "tag": "boost-vc30",
- "apk": "VudzyBoost-1.8.6.apk",
- "size": 1548436,
- "sha256": "3f0d4317645d1f94511e844e687ffd089739c96679f90a07330e7567461d0ef9",
- "patch": "VudzyBoost-1.8.6-from-vc28.vdp",
- "patchFrom": 28,
- "patchSize": 978147,
- "patchSha256": "7c261828019614de2edb75b01a7244f6a17c76ddefccda226e7b43f95d4d4144",
- "notes": "ابدأ بيفتح اللعبة + زرار إيقاف + قياس قبل وبعد على سيرفر اللعبة + شريط تحديث."
+ "vc": 31,
+ "name": "Vudzy Boost 1.8.7",
+ "tag": "boost-vc31",
+ "apk": "VudzyBoost-1.8.7.apk",
+ "size": 1551608,
+ "sha256": "492c15dd25562bbae6561837a77644b233ebecd0cda85abfd8a8845365a3fd1c",
+ "patch": "VudzyBoost-1.8.7-from-vc30.vdp",
+ "patchFrom": 30,
+ "patchSize": 979896,
+ "patchSha256": "633a5e0a8341ea961efa1ec5806a1fca330cccb55580062a6671a45440c65e86",
+ "notes": "نفق واحد (WARP للعبة) + عداد بينج عائم + كشف NAT بـSTUN."
 }
