@@ -5,9 +5,9 @@
  "apk": "VudzyBoost-1.9.6.apk",
  "size": 1559256,
  "sha256": "60b27d57349e549aea82c523879f000acefa500d80e9a377de20869c24b66a1d",
- "patch": "VudzyBoost-1.9.6-from-vc40.vdp",
- "patchFrom": 40,
- "patchSize": 984808,
- "patchSha256": "fec03e0b1009aaf59ce8a4a5f79e63bf7e57f44ebae18d1782c999c031ff09a8",
+ "patch": "VudzyBoost-1.9.6-from-vc39.vdp",
+ "patchFrom": 39,
+ "patchSize": 985673,
+ "patchSha256": "f387b6a1a2583f623e61499d4f3ace4f58d538cfca1ad67cd420faa465dcc4e4",
  "notes": "النفق بقى مايقدرش يقطع النت عن اللعبة: اللعبة تدخل النفق بعد رد حقيقي بس، وإلا تفضل على نتك والباقي هو اللي مقطوع."
 }
