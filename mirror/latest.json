@@ -1,13 +1,13 @@
 {
- "vc": 36,
- "name": "Vudzy Boost 1.9.0",
- "tag": "boost-vc36",
- "apk": "VudzyBoost-1.9.0.apk",
- "size": 1554468,
- "sha256": "4cd92605e07461930a33bb4a7f602934eba55d5dbbdb06a1511a896acb8ae1b6",
- "patch": "VudzyBoost-1.9.0-from-vc35.vdp",
- "patchFrom": 35,
- "patchSize": 974853,
- "patchSha256": "f2ea1617636bf8932e14adcd1f8aa3c908cee841b748a49d99971a5adf3fa7bf",
- "notes": "مراجعة شاملة: دورة حياة النفق، إشعار عند القفل، عدّاد البينج، wakelock، حفظ الجلسة، تهنيج الواجهة."
+ "vc": 37,
+ "name": "Vudzy Boost 1.9.1",
+ "tag": "boost-vc37",
+ "apk": "VudzyBoost-1.9.1.apk",
+ "size": 1555236,
+ "sha256": "09c6c2433ce05e7a4660cd8882a7c4a73051ef6ff634a90fa839a558a6ec1534",
+ "patch": "VudzyBoost-1.9.1-from-vc36.vdp",
+ "patchFrom": 36,
+ "patchSize": 979279,
+ "patchSha256": "4711e33e876c197aae965f14ed2de6ab64b112ab6d2bb2c484b60a68f100b428",
+ "notes": "التطبيق بره النفق + قياس حقيقي من جوه النفق عبر السوكيت المحمي."
 }
