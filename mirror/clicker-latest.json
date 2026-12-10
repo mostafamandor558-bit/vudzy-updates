@@ -1,14 +1,14 @@
 {
- "vc": 7,
- "name": "Vudzy Clicker 1.0.6",
- "tag": "clicker-vc7",
- "apk": "VudzyClicker-1.0.6.apk",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc7/VudzyClicker-1.0.6.apk",
- "size": 207940,
- "sizeBytes": 207940,
- "md5": "c12405391e935420ab884b26058a9e95",
- "sha256": "2f874abafa10d38c3487f8c6a4c239ff023c6d8ff2de7a0e1c41da76e47c89bd",
- "versionCode": 7,
- "versionName": "1.0.6",
- "notes": "نسخة مطابقة لترتيب أوتو كليكر: شيت إعدادات التوقف ومقاومة الكشف، إدارة الإعدادات المحفوظة بتشغيل/تعديل/المزيد مع استيراد وتصدير، وكل الإضافات بتاعتنا اتشالت."
+ "vc": 8,
+ "name": "Vudzy Clicker 1.0.7",
+ "tag": "clicker-vc8",
+ "apk": "VudzyClicker-1.0.7.apk",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc8/VudzyClicker-1.0.7.apk",
+ "size": 210228,
+ "sizeBytes": 210228,
+ "md5": "2895f8d640dcc992e8ef82ea45480025",
+ "sha256": "05123cc742b3268c74fbf679f4b694cb1f08e87d011a0d1f0d1e56e552ce6190",
+ "versionCode": 8,
+ "versionName": "1.0.7",
+ "notes": "الرئيسية زي الفيديو: هدف واحد من غير تعليمات، أخرى بتلات صفوف، رقم الإصدار تحت، وكل وضع ليه حالته. الشريط العائم في النسخة الجاية."
 }
