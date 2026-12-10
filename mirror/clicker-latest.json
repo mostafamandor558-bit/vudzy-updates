@@ -1,14 +1,14 @@
 {
- "vc": 19,
- "name": "Vudzy Clicker 1.1.7",
- "tag": "clicker-vc19",
- "apk": "VudzyClicker-1.1.7.apk",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc19/VudzyClicker-1.1.7.apk",
- "size": 215480,
- "sizeBytes": 215480,
- "md5": "bb24586e5553971245d29ac3fe8dea84",
- "sha256": "8b67dc8a303537a6b63f5247e26c386c6e873d13cc75bf6e55f0ae7dddeba56d",
- "versionCode": 19,
- "versionName": "1.1.7",
- "notes": "الكليكر المتعدد شغال: الشريط بيفتح ستة أيقونات مع ENABLE. مفيش تعتيم خالص، وX بينهي الجلسة ويشيل النقط."
+ "vc": 20,
+ "name": "Vudzy Clicker 1.1.8",
+ "tag": "clicker-vc20",
+ "apk": "VudzyClicker-1.1.8.apk",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc20/VudzyClicker-1.1.8.apk",
+ "size": 215684,
+ "sizeBytes": 215684,
+ "md5": "1b46c2e43db8d2a2d67040f7215d128f",
+ "sha256": "ea959cca4a39e621a46ec770e4fa923f2a49c95cc93c21334df34beeb3aebe2f",
+ "versionCode": 20,
+ "versionName": "1.1.8",
+ "notes": "علامة جديد بتظهر لوحدها أول ما يفتح، الكليكر المتعدد شغال، ومفيش تعتيم."
 }
