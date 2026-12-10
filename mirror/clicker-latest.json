@@ -1,14 +1,14 @@
 {
- "vc": 11,
- "name": "Vudzy Clicker 1.0.10",
- "tag": "clicker-vc11",
- "apk": "VudzyClicker-1.0.10.apk",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc11/VudzyClicker-1.0.10.apk",
- "size": 213968,
- "sizeBytes": 213968,
- "md5": "7f581ffb131ff03a6f3b1bef4ed6deda",
- "sha256": "c919df593341c88aa6470ad6e7df97c3e67b3b61c5b89ff29db7e12d99d2baa7",
- "versionCode": 11,
- "versionName": "1.0.10",
- "notes": "شريط عنوان وقائمة، إعدادات بالشكل الأصلي، مقبض سويتش على الزرار، أيقونة إزالة الإعلانات، نقط مرقّمة، واعتماد الشاشة طول ما الأداة موجودة."
+ "vc": 12,
+ "name": "Vudzy Clicker 1.1.0",
+ "tag": "clicker-vc12",
+ "apk": "VudzyClicker-1.1.0.apk",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc12/VudzyClicker-1.1.0.apk",
+ "size": 214020,
+ "sizeBytes": 214020,
+ "md5": "31a0d75027e656f51cb3e01846c3332a",
+ "sha256": "3329ee72d5819fc208253b5390137ef2fa7032f3a4efc7fc49feba58a525d050",
+ "versionCode": 12,
+ "versionName": "1.1.0",
+ "notes": "زي الأصل: شريط عنوان تيل، تلات كروت بنفس الكلام الإنجليزي، زرار بينك ومقبض سويتش، شيت إعدادات بنفس نص الأصل، ونقط زرقا مرقّمة."
 }
