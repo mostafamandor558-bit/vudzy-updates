@@ -1,14 +1,14 @@
 {
- "vc": 3,
- "name": "Vudzy Clicker 1.0.2",
- "tag": "clicker-vc3",
- "apk": "VudzyClicker-1.0.2.apk",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc3/VudzyClicker-1.0.2.apk",
- "size": 200564,
- "sizeBytes": 200564,
- "md5": "8b80988187ce66706aa3666810a7885e",
- "sha256": "9871e17caf7b11b8e5dbfde4b4121eebfd34d501713126e6d6916b23ef6651f9",
- "versionCode": 3,
- "versionName": "1.0.2",
- "notes": "تحديث من جوه التطبيق: فحص، تنزيل، وتثبيت بشاشة النظام، مع علامة تحديث متاح على اللوحة. الإنترنت لفحص التحديث بس."
+ "vc": 4,
+ "name": "Vudzy Clicker 1.0.3",
+ "tag": "clicker-vc4",
+ "apk": "VudzyClicker-1.0.3.apk",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc4/VudzyClicker-1.0.3.apk",
+ "size": 212120,
+ "sizeBytes": 212120,
+ "md5": "82a623c430020cf219d764687a66f602",
+ "sha256": "f831d63087513cde48df7a24168b7f1b71a7947d5c5150f4a9e3a15cd7935485",
+ "versionCode": 4,
+ "versionName": "1.0.3",
+ "notes": "٣ لمسات للتشغيل، لوحة عائمة بشعار التطبيق وعلامة إغلاق، ومش بتظهر لوحدها. شاشة أذونات واحدة."
 }
