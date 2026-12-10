@@ -1,14 +1,14 @@
 {
- "vc": 8,
- "name": "Vudzy Clicker 1.0.7",
- "tag": "clicker-vc8",
- "apk": "VudzyClicker-1.0.7.apk",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc8/VudzyClicker-1.0.7.apk",
- "size": 210228,
- "sizeBytes": 210228,
- "md5": "2895f8d640dcc992e8ef82ea45480025",
- "sha256": "05123cc742b3268c74fbf679f4b694cb1f08e87d011a0d1f0d1e56e552ce6190",
- "versionCode": 8,
- "versionName": "1.0.7",
- "notes": "الرئيسية زي الفيديو: هدف واحد من غير تعليمات، أخرى بتلات صفوف، رقم الإصدار تحت، وكل وضع ليه حالته. الشريط العائم في النسخة الجاية."
+ "vc": 9,
+ "name": "Vudzy Clicker 1.0.8",
+ "tag": "clicker-vc9",
+ "apk": "VudzyClicker-1.0.8.apk",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc9/VudzyClicker-1.0.8.apk",
+ "size": 211680,
+ "sizeBytes": 211680,
+ "md5": "ab135d24c18e45f126145fb304622e3b",
+ "sha256": "169d6f24bdeeab3df8a60ddeaaf2e861af9af7bc2ac3fd3b2b5bfd94c6adb1a2",
+ "versionCode": 9,
+ "versionName": "1.0.8",
+ "notes": "الأيقونة الصغيرة اللي بتتسحب، والقائمة الستة أيقونات على الشمال، والتشغيل منها، والتكرار والتسجيل، والتعتيم ورا القائمة."
 }
