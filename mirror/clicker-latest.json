@@ -1,14 +1,14 @@
 {
- "vc": 1,
- "name": "Vudzy Clicker 1.0.0",
- "tag": "clicker-vc1",
- "apk": "VudzyClicker-1.0.0.apk",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc1/VudzyClicker-1.0.0.apk",
- "size": 184068,
- "sizeBytes": 184068,
- "md5": "675f0ccda3df62da10b7243e8597e3ee",
- "sha256": "ec381e5ee0be63c3718d03164146a48ff9e5a8cd1ddbc1d3099d1ce6f9d0866f",
- "versionCode": 1,
- "versionName": "1.0.0",
- "notes": "أول إصدار: لوحة عائمة، حتى ٢٠ نقطة، تسجيل وإعادة، اهتزاز عشوائي، إيقاف بعد وقت أو دورات، إيقاف طارئ. بدون إنترنت وبدون إعلانات."
+ "vc": 2,
+ "name": "Vudzy Clicker 1.0.1",
+ "tag": "clicker-vc2",
+ "apk": "VudzyClicker-1.0.1.apk",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc2/VudzyClicker-1.0.1.apk",
+ "size": 191536,
+ "sizeBytes": 191536,
+ "md5": "b9fa85e5c3a29fd807e6c2ea464e78e2",
+ "sha256": "1ee68fcbcbb64aa85501debc3df2439d594dfb216b7df0a3f2d6f0c2da60308e",
+ "versionCode": 2,
+ "versionName": "1.0.1",
+ "notes": "تحديد النقاط على اللعبة نفسها من زرار + على اللوحة العائمة، واللوحة بتظهر أول ما تفعّل خدمة الوصول، وتنبيه واضح للأذونات الناقصة."
 }
