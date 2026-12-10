@@ -1,14 +1,14 @@
 {
- "vc": 4,
- "name": "Vudzy Clicker 1.0.3",
- "tag": "clicker-vc4",
- "apk": "VudzyClicker-1.0.3.apk",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc4/VudzyClicker-1.0.3.apk",
- "size": 212104,
- "sizeBytes": 212104,
- "md5": "c3143cd772943d991cab927e7624ef8f",
- "sha256": "946761b0872c310f65f06c49cb5873db1bec3a49fefebaea69f43f1fb6e2d3ba",
- "versionCode": 4,
- "versionName": "1.0.3",
- "notes": "٣ لمسات للتشغيل، لوحة عائمة بشعار التطبيق وعلامة إغلاق، ومش بتظهر لوحدها. شاشة أذونات واحدة."
+ "vc": 5,
+ "name": "Vudzy Clicker 1.0.4",
+ "tag": "clicker-vc5",
+ "apk": "VudzyClicker-1.0.4.apk",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc5/VudzyClicker-1.0.4.apk",
+ "size": 211904,
+ "sizeBytes": 211904,
+ "md5": "47cc0b3d5ab545a1da438e8835bb07cb",
+ "sha256": "8209337a56617d1fab01d9f4f1c426bc7d05244b2866f942393eded4c675ac78",
+ "versionCode": 5,
+ "versionName": "1.0.4",
+ "notes": "شاشة رئيسية بثلاث أقسام زي المرجع، تفعيل معناها جاهز واللوحة العائمة شريط رأسي، ومفيش شاشة أذونات."
 }
