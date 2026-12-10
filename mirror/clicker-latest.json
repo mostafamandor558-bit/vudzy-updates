@@ -1,14 +1,14 @@
 {
- "vc": 5,
- "name": "Vudzy Clicker 1.0.4",
- "tag": "clicker-vc5",
- "apk": "VudzyClicker-1.0.4.apk",
- "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc5/VudzyClicker-1.0.4.apk",
- "size": 211904,
- "sizeBytes": 211904,
- "md5": "47cc0b3d5ab545a1da438e8835bb07cb",
- "sha256": "8209337a56617d1fab01d9f4f1c426bc7d05244b2866f942393eded4c675ac78",
- "versionCode": 5,
- "versionName": "1.0.4",
- "notes": "شاشة رئيسية بثلاث أقسام زي المرجع، تفعيل معناها جاهز واللوحة العائمة شريط رأسي، ومفيش شاشة أذونات."
+ "vc": 6,
+ "name": "Vudzy Clicker 1.0.5",
+ "tag": "clicker-vc6",
+ "apk": "VudzyClicker-1.0.5.apk",
+ "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc6/VudzyClicker-1.0.5.apk",
+ "size": 212468,
+ "sizeBytes": 212468,
+ "md5": "0eba07044e9b454440a2c50d7803f5dc",
+ "sha256": "213242ae2cefc6fdef69087c6b3e6035f200221684258ecd5bd87e6ca7e675ab",
+ "versionCode": 6,
+ "versionName": "1.0.5",
+ "notes": "إصلاح: الشريط العائم مش بيرجع لوحده بعد تحديث أو إعادة تشغيل أو إعادة اتصال خدمة الوصول، والإخفاء بيفضل محفوظ."
 }
