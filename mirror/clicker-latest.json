@@ -1,15 +1,15 @@
 {
-  "vc": 23,
-  "name": "Vudzy Clicker 1.1.11",
-  "tag": "clicker-vc23",
-  "apk": "VudzyClicker-1.1.11.apk",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc23/VudzyClicker-1.1.11.apk",
-  "size": 219656,
-  "sizeBytes": 219656,
-  "md5": "078bd5e855ff1991b544d8f5eb81d656",
-  "sha256": "56e2f65a01153b033bd7c4f1169731ee8895954d54e49dc3ca531cd7507d81a0",
-  "versionCode": 23,
-  "versionName": "1.1.11",
-  "notes": "إصلاحات التسجيل: اتجاه السحب، الخلفية على thread منفصل، لف الموبايل، ضغط زرار الصوت المطول، وتنبيه نهاية التسجيل.",
-  "url": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/tag/clicker-vc23"
+  "vc": 24,
+  "name": "Vudzy Clicker 1.1.12",
+  "tag": "clicker-vc24",
+  "apk": "VudzyClicker-1.1.12.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc24/VudzyClicker-1.1.12.apk",
+  "size": 220056,
+  "sizeBytes": 220056,
+  "md5": "f8591575c25bd6f4d19b894cc349a41d",
+  "sha256": "0bcffd2f817b0a0492edb9d18db1be493d3ec204e4cdc4eaa198cff36f0edaed",
+  "versionCode": 24,
+  "versionName": "1.1.12",
+  "notes": "فحص التحديث: حد أقصى 8 ثواني، ونتيجة واضحة (تحديث/آخر نسخة/فشل بسبب).",
+  "url": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/tag/clicker-vc24"
 }
