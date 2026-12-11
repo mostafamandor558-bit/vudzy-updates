@@ -1,15 +1,15 @@
 {
-  "vc": 28,
-  "name": "Vudzy Clicker 1.1.16",
-  "tag": "clicker-vc28",
-  "apk": "VudzyClicker-1.1.16.apk",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc28/VudzyClicker-1.1.16.apk",
-  "size": 224248,
-  "sizeBytes": 224248,
-  "md5": "eefd4770da2581c0ed00223f9f72ce4f",
-  "sha256": "bdf6b8f29ff89178e18d9cf98a2731f62b4a3424861938c2bd3324d0f82c8ff9",
-  "versionCode": 28,
-  "versionName": "1.1.16",
-  "notes": "التسجيل بيعيد تنفيذ الحركات في التطبيق اللي تحته مرة واحدة عند نهاية التسجيل.",
-  "url": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/tag/clicker-vc28"
+  "vc": 29,
+  "name": "Vudzy Clicker 1.1.17",
+  "tag": "clicker-vc29",
+  "apk": "VudzyClicker-1.1.17.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc29/VudzyClicker-1.1.17.apk",
+  "size": 224676,
+  "sizeBytes": 224676,
+  "md5": "8a7803c5fe25c975c14a152ae494624d",
+  "sha256": "e334be3ba2d34489ac0f1f30472f252798a66510ab65be2e86755f6f645bed47",
+  "versionCode": 29,
+  "versionName": "1.1.17",
+  "notes": "التثبيت من جوه التطبيق اشتغل: زرار «تثبيت»، سطر صلاحية المصادر، واستكمال بعد السماح. ملف التحديث بيتقرأ صح، والسجل نص عادي.",
+  "url": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/tag/clicker-vc29"
 }
