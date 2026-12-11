@@ -1,13 +1,13 @@
 {
- "vc": 54,
- "name": "Vudzy Boost 1.10.9",
- "tag": "boost-vc54",
- "apk": "VudzyBoost-1.10.9.apk",
- "size": 1567632,
- "sha256": "8fcf99162270c14c031ed4f423e9cc518d5ca8054215fee7711f0b8958403bdc",
- "patch": "",
- "patchFrom": -1,
- "patchSize": 0,
- "patchSha256": "",
- "notes": "تقرير الجلسة كصورة قابلة للمشاركة + تاريخ آخر 20 جلسة على الجهاز."
+ "vc": 56,
+ "name": "Vudzy Boost 1.10.11",
+ "tag": "boost-vc56",
+ "apk": "VudzyBoost-1.10.11.apk",
+ "size": 1570656,
+ "sha256": "18c451fda16b086d746ceebd5945bbd80f07131704f17f81e490855a910340b9",
+ "patch": "VudzyBoost-1.10.11-from-vc55.vdp",
+ "patchFrom": 55,
+ "patchSize": 1000606,
+ "patchSha256": "2c1ad3f1646f7accce0913abcf4e76805842de95e7c9c6a2bd725f07db851026",
+ "notes": "الفتح بقى مضمون: لو حصل خطأ بيفتح بوضع آمن بدل ما يقفل، وبيعرض سطر الخطأ على الشاشة."
 }
