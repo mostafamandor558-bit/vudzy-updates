@@ -1,15 +1,15 @@
 {
-  "vc": 29,
-  "name": "Vudzy Clicker 1.1.17",
-  "tag": "clicker-vc29",
-  "apk": "VudzyClicker-1.1.17.apk",
-  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc29/VudzyClicker-1.1.17.apk",
-  "size": 224676,
-  "sizeBytes": 224676,
-  "md5": "8a7803c5fe25c975c14a152ae494624d",
-  "sha256": "e334be3ba2d34489ac0f1f30472f252798a66510ab65be2e86755f6f645bed47",
-  "versionCode": 29,
-  "versionName": "1.1.17",
-  "notes": "التثبيت من جوه التطبيق اشتغل: زرار «تثبيت»، سطر صلاحية المصادر، واستكمال بعد السماح. ملف التحديث بيتقرأ صح، والسجل نص عادي.",
-  "url": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/tag/clicker-vc29"
+  "vc": 30,
+  "name": "Vudzy Clicker 1.1.18",
+  "tag": "clicker-vc30",
+  "apk": "VudzyClicker-1.1.18.apk",
+  "apkUrl": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/download/clicker-vc30/VudzyClicker-1.1.18.apk",
+  "size": 225548,
+  "sizeBytes": 225548,
+  "md5": "99cb6541e0f412578993d9cfe381b821",
+  "sha256": "aec9ba3714644d4736a69f17412ea276fdb8e73b649428e4d01dd98b4912e62b",
+  "versionCode": 30,
+  "versionName": "1.1.18",
+  "notes": "التشغيل المجدول بيتأكد إن الشاشة شغالة والموبايل مفتوح قبل ما يضغط، ولو خدمة الإتاحة مقفولة بيقولها بإشعار فيه زرار للإعدادات.",
+  "url": "https://github.com/mostafamandor558-bit/vudzy-updates/releases/tag/clicker-vc30"
 }
